@@ -1,0 +1,13 @@
+# 学習データフォルダを除外
+bear.v2i.yolov8/
+# Mac特有のゴミファイルを除外
+.DS_Store
+bear.v2i.yolov8/
+person.v4i.yolov8/
+.DS_Store
+runs/
+*.pt
+bear.v2i.yolov8/
+person.v4i.yolov8/
+.DS_Store
+

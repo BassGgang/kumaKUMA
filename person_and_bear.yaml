@@ -1,0 +1,12 @@
+train:
+  - person.v4i.yolov8/train/images
+  - bear.v2i.yolov8/train/images
+val:
+  - person.v4i.yolov8/valid/images
+  - bear.v2i.yolov8/valid/images
+test:
+  - person.v4i.yolov8/test/images
+  - bear.v2i.yolov8/test/images
+
+nc: 2
+names: ['person', 'bear']
